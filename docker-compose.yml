@@ -1,0 +1,16 @@
+# Entorno Megashop:  docker compose up -d
+services:
+  mongo:
+    image: mongo:7
+    container_name: megashop-mongo
+    ports: ["27017:27017"]
+    volumes: ["mongo_data:/data/db", "./mongo:/scripts:ro"]
+  redis:
+    image: redis:7
+    container_name: megashop-redis
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "256mb", "--maxmemory-policy", "allkeys-lru"]
+    ports: ["6379:6379"]
+    volumes: ["redis_data:/data", "./redis:/scripts:ro"]
+volumes:
+  mongo_data:
+  redis_data:

@@ -1,0 +1,35 @@
+
+ECHO "=== STRING: set/get del estado del pedido ==="
+GET pedido:PED-00002:estado
+SET pedido:PED-00002:estado en_preparacion
+GET pedido:PED-00002:estado
+ECHO "=== EXPIRACIÓN: sesión de cliente (30 min) y token de seguimiento ==="
+SET sesion:tok_9f3a CLI-0001 EX 1800
+TTL sesion:tok_9f3a
+SETEX seguimiento:PED-00002 600 "https://megashop.pe/seguir/PED-00002"
+GET seguimiento:PED-00002
+SET promo:flash "-20% bebidas" EX 2
+GET promo:flash
+ECHO "=== HASH: datos críticos del cliente ==="
+HGETALL cliente:CLI-0001
+HGET cliente:CLI-0001 telefono
+HINCRBY cliente:CLI-0001 puntos 15
+HSET cliente:CLI-0001 ultimo_pedido PED-00002
+HMGET cliente:CLI-0001 nombre distrito puntos
+ECHO "=== HASH con TTL: carrito de compras (24 h) ==="
+HSET carrito:CLI-0001 PRO-001 2 PRO-007 1 PRO-015 3
+EXPIRE carrito:CLI-0001 86400
+HGETALL carrito:CLI-0001
+HINCRBY carrito:CLI-0001 PRO-001 1
+ECHO "=== SET: pedidos activos (en tránsito) ==="
+SCARD pedidos:activos
+SISMEMBER pedidos:activos PED-00002
+SREM pedidos:activos PED-00002
+SET pedido:PED-00002:estado en_camino
+SET pedido:PED-00002:estado entregado
+ECHO "=== ZSET: ranking de productos más vendidos ==="
+ZREVRANGE ranking:productos 0 4 WITHSCORES
+ECHO "=== ELIMINACIÓN ==="
+DEL carrito:CLI-0001
+EXISTS carrito:CLI-0001
+DEL sesion:tok_9f3a

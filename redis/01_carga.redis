@@ -1,0 +1,313 @@
+FLUSHDB
+HSET cliente:CLI-0001 nombre "Jose Vargas" telefono 977446522 distrito "Magdalena" puntos 307 activo 1
+HSET cliente:CLI-0002 nombre "Diego Rios" telefono 986848884 distrito "Magdalena" puntos 1 activo 1
+HSET cliente:CLI-0003 nombre "Jose Mendoza" telefono 923160265 distrito "Lince" puntos 160 activo 1
+HSET cliente:CLI-0004 nombre "Carmen Vargas" telefono 957866880 distrito "Jesús María" puntos 285 activo 1
+HSET cliente:CLI-0005 nombre "Pedro Torres" telefono 928909714 distrito "Pueblo Libre" puntos 363 activo 1
+HSET cliente:CLI-0006 nombre "Camila Castro" telefono 922171427 distrito "Jesús María" puntos 259 activo 1
+HSET cliente:CLI-0007 nombre "Gustavo Delgado" telefono 975905026 distrito "Jesús María" puntos 474 activo 1
+HSET cliente:CLI-0008 nombre "Daniela Ramos" telefono 913405927 distrito "Pueblo Libre" puntos 25 activo 1
+HSET cliente:CLI-0009 nombre "Daniela Delgado" telefono 999990712 distrito "San Isidro" puntos 246 activo 1
+HSET cliente:CLI-0010 nombre "Jose Salazar" telefono 971310167 distrito "Lince" puntos 342 activo 1
+HSET cliente:CLI-0011 nombre "Renato Rios" telefono 996820486 distrito "Magdalena" puntos 103 activo 1
+HSET cliente:CLI-0012 nombre "Carmen Quispe" telefono 914443850 distrito "Surco" puntos 250 activo 1
+HSET cliente:CLI-0013 nombre "Rosa Mendoza" telefono 975171986 distrito "Lince" puntos 339 activo 1
+HSET cliente:CLI-0014 nombre "Pedro Vargas" telefono 971425491 distrito "San Isidro" puntos 231 activo 1
+HSET cliente:CLI-0015 nombre "Luis Castro" telefono 974309920 distrito "San Isidro" puntos 49 activo 1
+HSET cliente:CLI-0016 nombre "Diego Flores" telefono 970316750 distrito "Miraflores" puntos 297 activo 1
+HSET cliente:CLI-0017 nombre "Maria Chavez" telefono 936681370 distrito "La Molina" puntos 279 activo 1
+HSET cliente:CLI-0018 nombre "Miguel Flores" telefono 910688684 distrito "Barranco" puntos 114 activo 1
+HSET cliente:CLI-0019 nombre "Ana Chavez" telefono 977742558 distrito "San Borja" puntos 81 activo 1
+HSET cliente:CLI-0020 nombre "Fiorella Mendoza" telefono 978142594 distrito "Jesús María" puntos 413 activo 1
+HSET cliente:CLI-0021 nombre "Lucia Huaman" telefono 962257400 distrito "San Isidro" puntos 180 activo 1
+HSET cliente:CLI-0022 nombre "Lucia Quispe" telefono 978503096 distrito "Lince" puntos 166 activo 1
+HSET cliente:CLI-0023 nombre "Andres Torres" telefono 986721298 distrito "Pueblo Libre" puntos 266 activo 1
+HSET cliente:CLI-0024 nombre "Gustavo Vargas" telefono 971581409 distrito "Pueblo Libre" puntos 204 activo 0
+HSET cliente:CLI-0025 nombre "Luis Quispe" telefono 997004064 distrito "Magdalena" puntos 386 activo 1
+HSET cliente:CLI-0026 nombre "Andres Paredes" telefono 912747414 distrito "Surco" puntos 489 activo 1
+HSET cliente:CLI-0027 nombre "Luis Castro" telefono 946615522 distrito "Jesús María" puntos 156 activo 1
+HSET cliente:CLI-0028 nombre "Luis Mendoza" telefono 972265651 distrito "Lince" puntos 90 activo 1
+HSET cliente:CLI-0029 nombre "Andres Torres" telefono 926120303 distrito "Magdalena" puntos 109 activo 1
+HSET cliente:CLI-0030 nombre "Maria Delgado" telefono 970950101 distrito "Barranco" puntos 426 activo 1
+HSET cliente:CLI-0031 nombre "Luis Quispe" telefono 957237950 distrito "Surco" puntos 293 activo 1
+HSET cliente:CLI-0032 nombre "Rosa Huaman" telefono 993320274 distrito "San Borja" puntos 288 activo 1
+HSET cliente:CLI-0033 nombre "Renato Flores" telefono 923617158 distrito "San Borja" puntos 54 activo 1
+HSET cliente:CLI-0034 nombre "Miguel Paredes" telefono 934896742 distrito "San Isidro" puntos 428 activo 0
+HSET cliente:CLI-0035 nombre "Sofia Flores" telefono 945011808 distrito "San Borja" puntos 443 activo 1
+HSET cliente:CLI-0036 nombre "Carmen Castro" telefono 912070978 distrito "Miraflores" puntos 158 activo 1
+HSET cliente:CLI-0037 nombre "Renato Chavez" telefono 957017385 distrito "Barranco" puntos 206 activo 1
+HSET cliente:CLI-0038 nombre "Rosa Chavez" telefono 972098495 distrito "Jesús María" puntos 256 activo 1
+HSET cliente:CLI-0039 nombre "Carmen Castro" telefono 949175656 distrito "Barranco" puntos 12 activo 1
+HSET cliente:CLI-0040 nombre "Sofia Mendoza" telefono 926416872 distrito "San Borja" puntos 462 activo 0
+HSET cliente:CLI-0041 nombre "Sofia Rojas" telefono 985277736 distrito "Miraflores" puntos 62 activo 1
+HSET cliente:CLI-0042 nombre "Ana Ramos" telefono 957518531 distrito "Pueblo Libre" puntos 296 activo 1
+HSET cliente:CLI-0043 nombre "Diego Castro" telefono 960624533 distrito "La Molina" puntos 64 activo 1
+HSET cliente:CLI-0044 nombre "Lucia Salazar" telefono 982656183 distrito "Magdalena" puntos 75 activo 1
+HSET cliente:CLI-0045 nombre "Lucia Mendoza" telefono 982631920 distrito "Lince" puntos 70 activo 1
+HSET cliente:CLI-0046 nombre "Fiorella Huaman" telefono 934065539 distrito "Magdalena" puntos 135 activo 1
+HSET cliente:CLI-0047 nombre "Daniela Rios" telefono 952613852 distrito "Miraflores" puntos 29 activo 1
+HSET cliente:CLI-0048 nombre "Daniela Cardenas" telefono 930246318 distrito "Jesús María" puntos 424 activo 1
+HSET cliente:CLI-0049 nombre "Rosa Vargas" telefono 958198779 distrito "Lince" puntos 242 activo 1
+HSET cliente:CLI-0050 nombre "Fiorella Mendoza" telefono 935219816 distrito "Surco" puntos 457 activo 0
+SET pedido:PED-00001:estado entregado
+SET pedido:PED-00002:estado confirmado
+SADD pedidos:activos PED-00002
+SET pedido:PED-00003:estado entregado
+SET pedido:PED-00004:estado entregado
+SET pedido:PED-00005:estado entregado
+SET pedido:PED-00006:estado en_camino
+SADD pedidos:activos PED-00006
+SET pedido:PED-00007:estado entregado
+SET pedido:PED-00008:estado cancelado
+SET pedido:PED-00009:estado en_preparacion
+SADD pedidos:activos PED-00009
+SET pedido:PED-00010:estado entregado
+SET pedido:PED-00011:estado entregado
+SET pedido:PED-00012:estado entregado
+SET pedido:PED-00013:estado entregado
+SET pedido:PED-00014:estado en_camino
+SADD pedidos:activos PED-00014
+SET pedido:PED-00015:estado entregado
+SET pedido:PED-00016:estado entregado
+SET pedido:PED-00017:estado en_camino
+SADD pedidos:activos PED-00017
+SET pedido:PED-00018:estado entregado
+SET pedido:PED-00019:estado entregado
+SET pedido:PED-00020:estado cancelado
+SET pedido:PED-00021:estado en_preparacion
+SADD pedidos:activos PED-00021
+SET pedido:PED-00022:estado entregado
+SET pedido:PED-00023:estado entregado
+SET pedido:PED-00024:estado entregado
+SET pedido:PED-00025:estado entregado
+SET pedido:PED-00026:estado cancelado
+SET pedido:PED-00027:estado entregado
+SET pedido:PED-00028:estado entregado
+SET pedido:PED-00029:estado entregado
+SET pedido:PED-00030:estado entregado
+SET pedido:PED-00031:estado entregado
+SET pedido:PED-00032:estado entregado
+SET pedido:PED-00033:estado entregado
+SET pedido:PED-00034:estado entregado
+SET pedido:PED-00035:estado entregado
+SET pedido:PED-00036:estado entregado
+SET pedido:PED-00037:estado en_camino
+SADD pedidos:activos PED-00037
+SET pedido:PED-00038:estado entregado
+SET pedido:PED-00039:estado entregado
+SET pedido:PED-00040:estado confirmado
+SADD pedidos:activos PED-00040
+SET pedido:PED-00041:estado confirmado
+SADD pedidos:activos PED-00041
+SET pedido:PED-00042:estado entregado
+SET pedido:PED-00043:estado entregado
+SET pedido:PED-00044:estado entregado
+SET pedido:PED-00045:estado entregado
+SET pedido:PED-00046:estado entregado
+SET pedido:PED-00047:estado entregado
+SET pedido:PED-00048:estado entregado
+SET pedido:PED-00049:estado entregado
+SET pedido:PED-00050:estado entregado
+SET pedido:PED-00051:estado entregado
+SET pedido:PED-00052:estado entregado
+SET pedido:PED-00053:estado entregado
+SET pedido:PED-00054:estado cancelado
+SET pedido:PED-00055:estado entregado
+SET pedido:PED-00056:estado entregado
+SET pedido:PED-00057:estado entregado
+SET pedido:PED-00058:estado entregado
+SET pedido:PED-00059:estado entregado
+SET pedido:PED-00060:estado entregado
+SET pedido:PED-00061:estado entregado
+SET pedido:PED-00062:estado cancelado
+SET pedido:PED-00063:estado entregado
+SET pedido:PED-00064:estado entregado
+SET pedido:PED-00065:estado entregado
+SET pedido:PED-00066:estado confirmado
+SADD pedidos:activos PED-00066
+SET pedido:PED-00067:estado entregado
+SET pedido:PED-00068:estado entregado
+SET pedido:PED-00069:estado en_camino
+SADD pedidos:activos PED-00069
+SET pedido:PED-00070:estado cancelado
+SET pedido:PED-00071:estado en_camino
+SADD pedidos:activos PED-00071
+SET pedido:PED-00072:estado entregado
+SET pedido:PED-00073:estado entregado
+SET pedido:PED-00074:estado entregado
+SET pedido:PED-00075:estado entregado
+SET pedido:PED-00076:estado entregado
+SET pedido:PED-00077:estado entregado
+SET pedido:PED-00078:estado entregado
+SET pedido:PED-00079:estado entregado
+SET pedido:PED-00080:estado cancelado
+SET pedido:PED-00081:estado entregado
+SET pedido:PED-00082:estado entregado
+SET pedido:PED-00083:estado en_camino
+SADD pedidos:activos PED-00083
+SET pedido:PED-00084:estado entregado
+SET pedido:PED-00085:estado entregado
+SET pedido:PED-00086:estado en_camino
+SADD pedidos:activos PED-00086
+SET pedido:PED-00087:estado entregado
+SET pedido:PED-00088:estado entregado
+SET pedido:PED-00089:estado entregado
+SET pedido:PED-00090:estado entregado
+SET pedido:PED-00091:estado entregado
+SET pedido:PED-00092:estado cancelado
+SET pedido:PED-00093:estado cancelado
+SET pedido:PED-00094:estado entregado
+SET pedido:PED-00095:estado entregado
+SET pedido:PED-00096:estado entregado
+SET pedido:PED-00097:estado entregado
+SET pedido:PED-00098:estado entregado
+SET pedido:PED-00099:estado entregado
+SET pedido:PED-00100:estado entregado
+SET pedido:PED-00101:estado entregado
+SET pedido:PED-00102:estado entregado
+SET pedido:PED-00103:estado entregado
+SET pedido:PED-00104:estado entregado
+SET pedido:PED-00105:estado entregado
+SET pedido:PED-00106:estado entregado
+SET pedido:PED-00107:estado entregado
+SET pedido:PED-00108:estado en_preparacion
+SADD pedidos:activos PED-00108
+SET pedido:PED-00109:estado en_camino
+SADD pedidos:activos PED-00109
+SET pedido:PED-00110:estado en_camino
+SADD pedidos:activos PED-00110
+SET pedido:PED-00111:estado entregado
+SET pedido:PED-00112:estado entregado
+SET pedido:PED-00113:estado entregado
+SET pedido:PED-00114:estado entregado
+SET pedido:PED-00115:estado entregado
+SET pedido:PED-00116:estado entregado
+SET pedido:PED-00117:estado entregado
+SET pedido:PED-00118:estado entregado
+SET pedido:PED-00119:estado en_camino
+SADD pedidos:activos PED-00119
+SET pedido:PED-00120:estado entregado
+SET pedido:PED-00121:estado entregado
+SET pedido:PED-00122:estado cancelado
+SET pedido:PED-00123:estado entregado
+SET pedido:PED-00124:estado entregado
+SET pedido:PED-00125:estado entregado
+SET pedido:PED-00126:estado entregado
+SET pedido:PED-00127:estado entregado
+SET pedido:PED-00128:estado entregado
+SET pedido:PED-00129:estado cancelado
+SET pedido:PED-00130:estado entregado
+SET pedido:PED-00131:estado pendiente
+SADD pedidos:activos PED-00131
+SET pedido:PED-00132:estado en_preparacion
+SADD pedidos:activos PED-00132
+SET pedido:PED-00133:estado entregado
+SET pedido:PED-00134:estado entregado
+SET pedido:PED-00135:estado pendiente
+SADD pedidos:activos PED-00135
+SET pedido:PED-00136:estado entregado
+SET pedido:PED-00137:estado entregado
+SET pedido:PED-00138:estado pendiente
+SADD pedidos:activos PED-00138
+SET pedido:PED-00139:estado cancelado
+SET pedido:PED-00140:estado entregado
+SET pedido:PED-00141:estado entregado
+SET pedido:PED-00142:estado entregado
+SET pedido:PED-00143:estado entregado
+SET pedido:PED-00144:estado en_preparacion
+SADD pedidos:activos PED-00144
+SET pedido:PED-00145:estado entregado
+SET pedido:PED-00146:estado entregado
+SET pedido:PED-00147:estado entregado
+SET pedido:PED-00148:estado entregado
+SET pedido:PED-00149:estado entregado
+SET pedido:PED-00150:estado entregado
+SET pedido:PED-00151:estado cancelado
+SET pedido:PED-00152:estado entregado
+SET pedido:PED-00153:estado confirmado
+SADD pedidos:activos PED-00153
+SET pedido:PED-00154:estado entregado
+SET pedido:PED-00155:estado cancelado
+SET pedido:PED-00156:estado entregado
+SET pedido:PED-00157:estado entregado
+SET pedido:PED-00158:estado cancelado
+SET pedido:PED-00159:estado en_camino
+SADD pedidos:activos PED-00159
+SET pedido:PED-00160:estado entregado
+SET pedido:PED-00161:estado entregado
+SET pedido:PED-00162:estado entregado
+SET pedido:PED-00163:estado entregado
+SET pedido:PED-00164:estado entregado
+SET pedido:PED-00165:estado entregado
+SET pedido:PED-00166:estado entregado
+SET pedido:PED-00167:estado entregado
+SET pedido:PED-00168:estado entregado
+SET pedido:PED-00169:estado entregado
+SET pedido:PED-00170:estado entregado
+SET pedido:PED-00171:estado entregado
+SET pedido:PED-00172:estado entregado
+SET pedido:PED-00173:estado entregado
+SET pedido:PED-00174:estado cancelado
+SET pedido:PED-00175:estado entregado
+SET pedido:PED-00176:estado entregado
+SET pedido:PED-00177:estado pendiente
+SADD pedidos:activos PED-00177
+SET pedido:PED-00178:estado entregado
+SET pedido:PED-00179:estado entregado
+SET pedido:PED-00180:estado entregado
+SET pedido:PED-00181:estado entregado
+SET pedido:PED-00182:estado entregado
+SET pedido:PED-00183:estado entregado
+SET pedido:PED-00184:estado entregado
+SET pedido:PED-00185:estado cancelado
+SET pedido:PED-00186:estado entregado
+SET pedido:PED-00187:estado entregado
+SET pedido:PED-00188:estado entregado
+SET pedido:PED-00189:estado entregado
+SET pedido:PED-00190:estado entregado
+SET pedido:PED-00191:estado entregado
+SET pedido:PED-00192:estado entregado
+SET pedido:PED-00193:estado entregado
+SET pedido:PED-00194:estado entregado
+SET pedido:PED-00195:estado entregado
+SET pedido:PED-00196:estado entregado
+SET pedido:PED-00197:estado entregado
+SET pedido:PED-00198:estado entregado
+SET pedido:PED-00199:estado cancelado
+SET pedido:PED-00200:estado entregado
+ZADD ranking:productos 34 PRO-020
+ZADD ranking:productos 58 PRO-003
+ZADD ranking:productos 42 PRO-013
+ZADD ranking:productos 42 PRO-011
+ZADD ranking:productos 29 PRO-034
+ZADD ranking:productos 37 PRO-002
+ZADD ranking:productos 57 PRO-012
+ZADD ranking:productos 44 PRO-021
+ZADD ranking:productos 13 PRO-016
+ZADD ranking:productos 28 PRO-023
+ZADD ranking:productos 50 PRO-030
+ZADD ranking:productos 29 PRO-006
+ZADD ranking:productos 47 PRO-018
+ZADD ranking:productos 32 PRO-029
+ZADD ranking:productos 46 PRO-017
+ZADD ranking:productos 43 PRO-022
+ZADD ranking:productos 43 PRO-027
+ZADD ranking:productos 43 PRO-007
+ZADD ranking:productos 59 PRO-032
+ZADD ranking:productos 45 PRO-035
+ZADD ranking:productos 43 PRO-001
+ZADD ranking:productos 38 PRO-010
+ZADD ranking:productos 42 PRO-009
+ZADD ranking:productos 29 PRO-005
+ZADD ranking:productos 33 PRO-033
+ZADD ranking:productos 48 PRO-024
+ZADD ranking:productos 37 PRO-026
+ZADD ranking:productos 35 PRO-031
+ZADD ranking:productos 41 PRO-014
+ZADD ranking:productos 37 PRO-008
+ZADD ranking:productos 40 PRO-025
+ZADD ranking:productos 21 PRO-036
+ZADD ranking:productos 36 PRO-004
+ZADD ranking:productos 28 PRO-028
+ZADD ranking:productos 19 PRO-015
+ZADD ranking:productos 46 PRO-019
