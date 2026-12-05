@@ -1,6 +1,18 @@
-# Megashop – Base de datos no relacional (MongoDB + Redis)
+<div align="center">
 
-**Unidad didáctica:** Base de Datos no Relacionales · **Evaluación parcial**
+# ZEGEL – Escuela de Tecnología
+
+## Base de datos no relacional para Megashop
+### MongoDB + Redis
+
+</div>
+
+| | |
+|---|---|
+| **Curso** | Base de Datos no Relacionales |
+| **Evaluación** | Parcial |
+| **Grupo** | 7 |
+| **Docente** | Contreras Martinez, Felix Rafael |
 
 **Integrantes**
 - Arbaiza Lora, Abel Alexander
@@ -45,9 +57,13 @@ Megashop es una plataforma de e-commerce de delivery que organiza sus pedidos en
 | `generador/generar_dataset.py` | Regenera todo el dataset (semilla fija 2026) |
 | `docs/guion_video.md` | Guion cronometrado del video (≤ 5 min) |
 
-### Ejecución
+### Clonar y ejecutar
+
+Requisito: Docker Desktop abierto (motor en ejecución).
 
 ```bash
+git clone https://github.com/Renato2209/Grupo5_preliminar.git
+cd Grupo5_preliminar
 docker compose up -d
 
 # MongoDB (orden obligatorio)
@@ -302,6 +318,6 @@ Se miden con `redis/03_latencia.sh` (`redis-benchmark`, p50) y `mongo/04_latenci
 
 ## 8. Evidencia en video
 
-Pendiente de grabar (máx. 5 min). Guion cronometrado en `docs/guion_video.md`: inserción, consultas y eliminación en MongoDB y Redis, y breve explicación del modelo.
+El video no se sube al repositorio (por su peso); se enlaza desde aquí. Guion cronometrado en `docs/guion_video.md`: inserción, consultas y eliminación en MongoDB y Redis, y breve explicación del modelo.
 
 Enlace del video: _(pegar aquí)_
