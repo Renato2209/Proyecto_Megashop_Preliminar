@@ -230,7 +230,7 @@ Resultado: `deletedCount: 1`. La colección vuelve a tener 200 pedidos.
 db.pedidos.find({ cliente_id: "CLI-0001" }).explain("executionStats")                  // con índice
 db.pedidos.find({ cliente_id: "CLI-0001" }).hint({ $natural: 1 }).explain("executionStats") // sin índice
 ```
-Con el índice `{cliente_id, fecha_pedido}` el plan usa `IXSCAN` y examina solo los 5 documentos del cliente; sin índice usa `COLLSCAN` y recorre los 200 documentos de la colección. El script imprime ambos planes y sus tiempos.
+Resultado real: con el índice `{cliente_id, fecha_pedido}` el plan usa `IXSCAN` y examina solo los 5 documentos del cliente; sin índice usa `COLLSCAN` y recorre los 200 documentos de la colección.
 
 ### Redis (`redis/02_operaciones.redis`)
 
@@ -251,15 +251,27 @@ Ejecutado en un servidor Redis real tras cargar `01_carga.redis`:
 
 ### Latencia: Redis frente a MongoDB
 
-Se miden con `redis/03_latencia.sh` y `mongo/04_latencia.js`. Los tiempos dependen de cada máquina. En una prueba local de Redis (10 000 lecturas de una clave) la latencia por lectura fue de aproximadamente 0.04 ms.
+Se miden con `redis/03_latencia.sh` (`redis-benchmark`, p50) y `mongo/04_latencia.js` (promedio de 1000 lecturas desde `mongosh`). Prueba real en Docker sobre el dataset de 200 pedidos:
 
 | Lectura | Latencia por operación |
 |---|---|
-| Redis `GET pedido:PED-00002:estado` | _(pegar resultado)_ |
-| Redis `HGETALL cliente:CLI-0001` | _(pegar resultado)_ |
-| MongoDB `findOne` por `_id` | _(pegar resultado)_ |
-| MongoDB `find` por `cliente_id` con índice | _(pegar resultado)_ |
-| MongoDB `find` por `cliente_id` sin índice | _(pegar resultado)_ |
+| Redis `GET pedido:PED-00002:estado` | 0.135 ms (p50) |
+| Redis `HGETALL cliente:CLI-0001` | 0.143 ms (p50) |
+| MongoDB `findOne` por `_id` | 2.807 ms |
+| MongoDB `find` por `cliente_id` con índice | 3.446 ms |
+| MongoDB `find` por `cliente_id` sin índice | 2.820 ms |
+
+**Análisis:**
+- Redis respondió unas **20 veces más rápido** que MongoDB (≈0.14 ms frente a ≈2.8 ms) en lecturas simples. Esto justifica usar Redis para el seguimiento de estados y los datos del cliente, que se consultan constantemente.
+- Los tiempos de MongoDB incluyen la sobrecarga de ejecutar cada consulta desde `mongosh` dentro de Docker, por lo que sirven para comparar órdenes de magnitud y no son una medición pura del servidor.
+- Con solo 200 pedidos el índice no reduce el tiempo total (3.4 ms con índice frente a 2.8 ms sin índice): la colección es tan pequeña que recorrerla entera es igual de rápido y la diferencia se pierde en el ruido. Donde sí se ve el efecto del índice es en el trabajo realizado, como muestra `explain()`:
+
+| Plan (`explain("executionStats")`) | Etapa | Documentos examinados | Devueltos |
+|---|---|---|---|
+| Con índice `{cliente_id, fecha_pedido}` | `IXSCAN` | 5 | 5 |
+| Sin índice (`hint({$natural: 1})`) | `COLLSCAN` | 200 | 5 |
+
+  El índice examina 40 veces menos documentos. Con miles o millones de pedidos, esa diferencia se traduce en una mejora de tiempo muy grande.
 
 ---
 
@@ -288,3 +300,8 @@ Se miden con `redis/03_latencia.sh` y `mongo/04_latencia.js`. Los tiempos depend
 
 ---
 
+## 8. Evidencia en video
+
+Pendiente de grabar (máx. 5 min). Guion cronometrado en `docs/guion_video.md`: inserción, consultas y eliminación en MongoDB y Redis, y breve explicación del modelo.
+
+Enlace del video: _(pegar aquí)_
