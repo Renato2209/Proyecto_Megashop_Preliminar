@@ -288,6 +288,3 @@ Se miden con `redis/03_latencia.sh` y `mongo/04_latencia.js`. Los tiempos depend
 
 ---
 
-## 8. Evidencia en video
-
-Pendiente de grabar (máx. 5 min). Guion cronometrado en `docs/guion_video.md`: inserción, consultas y eliminación en MongoDB y Redis, y breve explicación del modelo.
