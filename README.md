@@ -320,4 +320,4 @@ Se miden con `redis/03_latencia.sh` (`redis-benchmark`, p50) y `mongo/04_latenci
 
 El video no se sube al repositorio (por su peso); se enlaza desde aquí. Guion cronometrado en `docs/guion_video.md`: inserción, consultas y eliminación en MongoDB y Redis, y breve explicación del modelo.
 
-Enlace del video: _(pegar aquí)_
+Enlace del video: https://youtu.be/qlHfZJLwg90
