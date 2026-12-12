@@ -320,4 +320,4 @@ Se miden con `redis/03_latencia.sh` (`redis-benchmark`, p50) y `mongo/04_latenci
 
 Video inserción, consultas y eliminación en MongoDB y Redis, y breve explicación del modelo.
 
-Enlace del video: https://youtu.be/qlHfZJLwg90
+Enlace del video: https://youtu.be/jd4hxm6dIpY
